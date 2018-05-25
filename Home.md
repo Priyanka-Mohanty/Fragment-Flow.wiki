@@ -1,5 +1,6 @@
 # Fragment-Flow
 
+
 Suppose ,A activity contains Fragment A,B,C,D and E .
 The normal flow of open fragment is A->B->C->D->E.
 And the flow of fragment,after click on the  back button : E->D->C->B->A.
@@ -8,6 +9,8 @@ To acheieve the above scenario, with the help of following these method :
 #### fragmentTransaction.addToBackStack(null); 
 #### fragmentManager.popBackStack(null,FragmentManager.POP_BACK_STACK_INCLUSIVE); 
 #### fragmentManager.popBackStackImmediate(null,FragmentManager.POP_BACK_STACK_INCLUSIVE);
+
+![](https://raw.githubusercontent.com/Priyanka-Mohanty/Fragment-Flow/master/20180525_215607.gif)
 
 ## If We want to move from Frgment E -> A ,Then these are the following code
 
